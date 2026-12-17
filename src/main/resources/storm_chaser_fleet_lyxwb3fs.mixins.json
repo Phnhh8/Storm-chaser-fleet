@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "storm_chaser_fleet_lyxwb3fs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "client.StormChaserFleetHideRiderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
