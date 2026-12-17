@@ -1,8 +1,0 @@
-{
-  "schemaVersion": 1,
-  "id": "mymod",
-  "version": "${version}",
-   "name": "Storm Chaser Fleet",
-  "entrypoints": { "main": ["com.example.Storm-chaser-fleet"] },
-  "depends": { "minecraft": "~1.20.1", "fabric-api": "*" }
-}
