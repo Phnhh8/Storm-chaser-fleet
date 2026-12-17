@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "storm-chaser-fleet-lyxwb3fs",
+  "version": "${version}",
+  "name": "Storm Chaser Fleet",
+  "description": "Storm Chaser vehicles, F1-F5 tornadoes, and deployment items.",
+  "authors": [],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "storm_chaser_fleet_lyxwb3fs.StormChaserFleet"
+    ],
+    "client": [
+      "storm_chaser_fleet_lyxwb3fs.StormChaserFleetClient"
+    ]
+  },
+  "mixins": [
+    "storm_chaser_fleet_lyxwb3fs.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=1.21"
+  }
+}
